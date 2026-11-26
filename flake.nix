@@ -15,8 +15,7 @@
         in {
           default = self.packages.${system}.vintagestory-server;
           vintagestory-server = pkgs.callPackage ./vintagestory-server.nix { };
+          vintagestory-bot = pkgs.callPackage ./vintagestory-bot.nix { };
         });
-
-      nixosModules.default = import ./module.nix;
     };
 }
